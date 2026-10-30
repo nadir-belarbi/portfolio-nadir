@@ -1,5 +1,7 @@
 # Portfolio - Abderrahim Nadir Belarbi
 
+> **How this project was made:** Built with assistance from AI tools; I customized the layout, edited the HTML/CSS/JS, and tested the site myself. Study notes on the code are in [`docs/notes.md`](docs/notes.md).
+
 Bilingual (EN/ES) one-page portfolio. Plain HTML, CSS and vanilla JavaScript. No build step.
 
 ## Run locally
