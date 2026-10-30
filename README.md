@@ -11,7 +11,6 @@ Open `index.html` in a browser, or run `npx serve .`.
 
 ## Edit your content
 - Texts (EN/ES): `js/main.js` (the `dict` object) and the matching `data-i18n` keys in `index.html`.
-- Items marked `[PLACEHOLDER]` (email, prices) must be filled in before publishing.
 
 ## How I built it
 The code was generated with AI (Antigravity). My role: requirements, prompts, testing, corrections and decisions. My JavaScript level is basic (I can read and modify code).

@@ -37,7 +37,7 @@
       serv_3: 'Custom features and simple dashboards for business owners',
       serv_4: 'Deployment on Netlify and Systeme.io',
       serv_5: 'Post-sale support for changes and maintenance',
-      serv_price: 'Prices and packages: [PLACEHOLDER]',
+      serv_price: 'Custom pricing based on project requirements. Quotes available on request.',
       contact_title: 'Contact',
       contact_p: 'The best way to reach me is LinkedIn or GitHub.'
     },
@@ -74,7 +74,7 @@
       serv_3: 'Funciones a medida y paneles sencillos para el dueño del negocio',
       serv_4: 'Despliegue en Netlify y Systeme.io',
       serv_5: 'Soporte posventa para cambios y mantenimiento',
-      serv_price: 'Precios y paquetes: [PLACEHOLDER]',
+      serv_price: 'Presupuestos a medida según las necesidades de cada proyecto. Consulta sin compromiso.',
       contact_title: 'Contacto',
       contact_p: 'La mejor forma de contactarme es LinkedIn o GitHub.'
     }
